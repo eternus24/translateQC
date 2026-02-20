@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
+tensorflow
+missingno
+streamlit
+joblib
+google-cloud-translate
+transformers
+sentencepiece
+torch

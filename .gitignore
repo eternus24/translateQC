@@ -1,0 +1,28 @@
+# 가상환경
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pyo
+.Python
+
+# 환경변수/키 (중요)
+.env
+.env.local
+*.json
+!package.json
+
+# 데이터/모델 (용량, 민감 데이터 고려)
+data/raw/
+data/processed/
+*.h5
+*.pkl
+*.part0
+
+# IDE
+.idea/
+.vscode/
